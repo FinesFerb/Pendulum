@@ -1,0 +1,17 @@
+C:\Users\karga\source\repos\ComputerGraphics3D\ComputerGraphics3D\obj\Debug\net8.0-windows\ComputerGraphics3D.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\karga\source\repos\ComputerGraphics3D\ComputerGraphics3D\obj\Debug\net8.0-windows\ComputerGraphics3D.AssemblyInfoInputs.cache
+C:\Users\karga\source\repos\ComputerGraphics3D\ComputerGraphics3D\obj\Debug\net8.0-windows\ComputerGraphics3D.AssemblyInfo.cs
+C:\Users\karga\source\repos\ComputerGraphics3D\ComputerGraphics3D\obj\Debug\net8.0-windows\ComputerGraphics3D.csproj.CoreCompileInputs.cache
+C:\Users\karga\source\repos\ComputerGraphics3D\ComputerGraphics3D\obj\Debug\net8.0-windows\ComputerGraphics3D.csproj.GenerateResource.cache
+C:\Users\karga\source\repos\ComputerGraphics3D\ComputerGraphics3D\bin\Debug\net8.0-windows\ComputerGraphics3D.exe
+C:\Users\karga\source\repos\ComputerGraphics3D\ComputerGraphics3D\bin\Debug\net8.0-windows\ComputerGraphics3D.deps.json
+C:\Users\karga\source\repos\ComputerGraphics3D\ComputerGraphics3D\bin\Debug\net8.0-windows\ComputerGraphics3D.runtimeconfig.json
+C:\Users\karga\source\repos\ComputerGraphics3D\ComputerGraphics3D\bin\Debug\net8.0-windows\ComputerGraphics3D.dll
+C:\Users\karga\source\repos\ComputerGraphics3D\ComputerGraphics3D\bin\Debug\net8.0-windows\ComputerGraphics3D.pdb
+C:\Users\karga\source\repos\ComputerGraphics3D\ComputerGraphics3D\obj\Debug\net8.0-windows\ComputerGraphics3D.dll
+C:\Users\karga\source\repos\ComputerGraphics3D\ComputerGraphics3D\obj\Debug\net8.0-windows\refint\ComputerGraphics3D.dll
+C:\Users\karga\source\repos\ComputerGraphics3D\ComputerGraphics3D\obj\Debug\net8.0-windows\ComputerGraphics3D.pdb
+C:\Users\karga\source\repos\ComputerGraphics3D\ComputerGraphics3D\obj\Debug\net8.0-windows\ComputerGraphics3D.genruntimeconfig.cache
+C:\Users\karga\source\repos\ComputerGraphics3D\ComputerGraphics3D\obj\Debug\net8.0-windows\ref\ComputerGraphics3D.dll
+C:\Users\karga\source\repos\ComputerGraphics3D\ComputerGraphics3D\obj\Debug\net8.0-windows\Pendulum.Matrix3x3.resources
+C:\Users\karga\source\repos\ComputerGraphics3D\ComputerGraphics3D\obj\Debug\net8.0-windows\Pendulum.Program.resources
